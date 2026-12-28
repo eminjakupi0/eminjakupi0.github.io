@@ -1,0 +1,165 @@
+:root {
+      --bg: #f3f5fb;
+      --kart: #ffffff;
+      --metin: #1e293b;
+      --ikincil: #64748b;
+      --ana: #3b5bdb;
+      --ana-yumusak: #edf2ff;
+      --sinir: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 36px auto;
+      padding: 0 18px;
+      line-height: 1.65;
+      color: var(--metin);
+      background: linear-gradient(180deg, #eef2ff 0%, var(--bg) 220px);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--kart);
+      border: 1px solid var(--sinir);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .profil-foto {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--ana-yumusak);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0 0 4px 0;
+      font-size: 1.7rem;
+      color: #0f172a;
+    }
+
+    .alt-baslik {
+      margin: 2px 0;
+      color: var(--ikincil);
+      font-size: 0.95rem;
+    }
+
+    .sekmeler {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .sekme-btn {
+      border: 1px solid var(--sinir);
+      background: var(--kart);
+      color: var(--metin);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .sekme-btn:hover {
+      border-color: var(--ana);
+      color: var(--ana);
+      background: var(--ana-yumusak);
+    }
+
+    .sekme-btn.aktif {
+      background: var(--ana);
+      color: #ffffff;
+      border-color: var(--ana);
+      box-shadow: 0 4px 12px rgba(59, 91, 219, 0.25);
+    }
+
+    /* Sekme içerikleri */
+    main {
+      background: var(--kart);
+      border: 1px solid var(--sinir);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .sekme-icerik {
+      display: none;
+    }
+
+    .sekme-icerik.aktif {
+      display: block;
+      animation: gecis 0.2s ease;
+    }
+
+    @keyframes gecis {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      margin: 0 0 14px 0;
+      font-size: 1.25rem;
+      color: var(--ana);
+      border-bottom: 2px solid var(--ana-yumusak);
+      padding-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    small {
+      color: var(--ikincil);
+    }
+
+    .etiketler {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .etiketler span {
+      background: var(--ana-yumusak);
+      color: var(--ana);
+      border: 1px solid #dbe4ff;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--ana);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: var(--ikincil);
+    }

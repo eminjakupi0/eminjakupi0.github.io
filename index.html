@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emin Özbek - Kişisel CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img src="./img/image.jpeg" alt="Profil Fotoğrafı" class="profil-foto">
+    <div>
+      <h1>Emin Özbek</h1>
+      <p class="alt-baslik">Lisans Öğrencisi • Bilişim Sistemleri ve Teknolojileri</p>
+      <p class="alt-baslik">Mersin Üniversitesi</p>
+      <p class="alt-baslik">İnegöl, Bursa / Mersin</p>
+    </div>
+  </header>
+
+  <nav class="sekmeler" role="tablist" aria-label="CV Bölümleri">
+    <button class="sekme-btn aktif" role="tab" aria-selected="true" data-sekme="hakkimda">Hakkımda</button>
+    <button class="sekme-btn" role="tab" aria-selected="false" data-sekme="egitim">Okul</button>
+    <button class="sekme-btn" role="tab" aria-selected="false" data-sekme="basarimlar">CV & Başarımlar</button>
+    <button class="sekme-btn" role="tab" aria-selected="false" data-sekme="iletisim">İletişim</button>
+  </nav>
+
+  <main>
+    <section id="hakkimda" class="sekme-icerik aktif" role="tabpanel">
+      <h2>Hakkımda</h2>
+      <p>
+        Mersin Üniversitesi'nde lisans eğitimime devam ediyorum. Veri bilimi ve yapay zeka alanlarında ilerlemek için Python ve temel analiz araçları üzerine çalışıyorum.
+      </p>
+      <div class="etiketler">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Veri Bilimi</span>
+        <span>Yapay Zeka</span>
+        <span>HTML / CSS</span>
+        <span>C#</span>
+        <span>PostgreSQL</span>
+        <span>Javascript</span>
+        <span>Node.JS</span>
+        <span>React.JS</span>
+      </div>
+    </section>
+
+    <section id="egitim" class="sekme-icerik" role="tabpanel">
+      <h2>Okul & Eğitim</h2>
+      <ul>
+        <li>
+          <strong>Mesafe Koleji </strong> Mesleki Ve Teknik Anadolu Lisesi<br>
+          <small>Bilişim Sistemleri ve Teknolojileri </br> Mezuniyet: 2024 | Bursa</small>
+        </li>
+        <li>
+          <strong>Mersin Üniversitesi</strong> Bilişim Sistemleri ve Teknolojileri<br>
+          <small>2026 – Devam Ediyor | Mersin</small>
+        </li>
+        <li>
+          <strong>BTK Akademi</strong> — Sıfırdan İleri Seviye Python Programlama<br>
+          <small>2026 | Çevrimiçi</small>
+        </li>
+        
+      </ul>
+    </section>
+
+    <section id="basarimlar" class="sekme-icerik" role="tabpanel">
+      <h2>CV, Başarımlar & Projeler</h2>
+      <ul>
+        <li>
+          <strong>Başarımlarım</strong><br>
+          <small>05.03.2023</small> — HTML5 ile Web Geliştirme </br>
+          <small>07.03.2023</small> — CSS Temelleri </br>
+          <small>28.08.2025</small> — Versiyon Kontrolleri: Git ve GitHub </br>
+        </li>
+        <li>
+          <strong>Projeleriim</strong><br>
+          <small>Devexpress ile C# </small> — Entity Framework Linq Asp Üzerinde DevExpress ile Mail - Sms- Raporlama Modüllü Bir Proje
+        </li>
+        <li>
+          <strong>Deneyimlerim</strong><br>
+          <small>2023 - 2024</small> — MotapErp yazılım şirketinde 40 gün staj.
+        </li>
+      </ul>
+    </section>
+
+    <section id="iletisim" class="sekme-icerik" role="tabpanel">
+      <h2>İletişim</h2>
+      <ul>
+        <li><strong>E-posta:</strong> <a href="mailto:eminjakupi0@gmail.com">eminjakupi0@gmail.com</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/emin-jakupi-a1a845348/" target="_blank">linkedin.com/in/emin-jakupi-a1a845348</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/eminjakupi0" target="_blank">github.com/eminjakupi0</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Emin Özbek</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
